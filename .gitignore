@@ -1,0 +1,7 @@
+.venv/
+.python/
+.uv-cache/
+.npm-cache/
+.playwright/
+.bundle-audit/
+reference/

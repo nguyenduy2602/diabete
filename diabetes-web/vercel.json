@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "frontend": {"root": "frontend", "framework": "vite", "buildCommand": "npm run build", "outputDirectory": "dist"},
+    "backend": {"root": "backend", "framework": "fastapi", "entrypoint": "main:app", "functions": {"**/*.py": {"maxDuration": 60, "includeFiles": "{artifacts/**,knowledge/**,reinforcement_learning/*.json}", "excludeFiles": "{tests/**,**/__pycache__/**,artifacts/test_predictions.csv,artifacts/mlp_history.csv,artifacts/model_comparison.csv}"}}}
+  },
+  "rewrites": [
+    {"source": "/api/(.*)", "destination": {"service": "backend"}},
+    {"source": "/(.*)", "destination": {"service": "frontend"}}
+  ]
+}

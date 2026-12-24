@@ -1,0 +1,14 @@
+.venv/
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+.env
+.vercel/
+docs/report.pdf
+docs/report.txt
+reference/
+frontend/test-results/
+frontend/playwright-report/
+*.tsbuildinfo
+backend/artifacts/knn.joblib

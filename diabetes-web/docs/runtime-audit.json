@@ -1,0 +1,56 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.14",
+  "timing_scope": "local direct inference; 10 warm calls, all seven models cached; not HTTP/cloud",
+  "latency": [
+    {
+      "model": "logistic_regression",
+      "first_call_ms": 1330.7870000135154,
+      "warm_p50_ms": 2.2617499926127493,
+      "warm_p95_ms": 3.1599500041920687
+    },
+    {
+      "model": "knn",
+      "first_call_ms": 113.59239998273551,
+      "warm_p50_ms": 22.839300043415278,
+      "warm_p95_ms": 26.527344982605428
+    },
+    {
+      "model": "decision_tree",
+      "first_call_ms": 25.356599944643676,
+      "warm_p50_ms": 2.472899970598519,
+      "warm_p95_ms": 3.460150014143437
+    },
+    {
+      "model": "random_forest",
+      "first_call_ms": 206.59279997926205,
+      "warm_p50_ms": 27.94694999465719,
+      "warm_p95_ms": 30.13196004903875
+    },
+    {
+      "model": "gaussian_nb",
+      "first_call_ms": 7.08939996547997,
+      "warm_p50_ms": 3.1514999573118985,
+      "warm_p95_ms": 4.3401000439189374
+    },
+    {
+      "model": "gradient_boosting",
+      "first_call_ms": 18.108800053596497,
+      "warm_p50_ms": 3.264149941969663,
+      "warm_p95_ms": 3.850159968715161
+    },
+    {
+      "model": "mlp",
+      "first_call_ms": 4.926599911414087,
+      "warm_p50_ms": 2.104249957483262,
+      "warm_p95_ms": 2.808609989006072
+    }
+  ],
+  "local_peak_working_set_bytes": 227639296,
+  "linux_wheel_dependencies_bytes": 263741816,
+  "backend_source_and_artifacts_without_knn_bytes": 6641464,
+  "frontend_dist_bytes": 1096855,
+  "vercel_build_verified": false,
+  "vercel_project_services_verified": false,
+  "estimated_uncompressed_python_inputs_bytes": 270383280
+}

@@ -1,0 +1,12 @@
+docs/
+tools/
+frontend/tests/
+frontend/test-results/
+frontend/playwright-report/
+backend/tests/
+backend/__pycache__/
+backend/artifacts/knn.joblib
+backend/artifacts/test_predictions.csv
+backend/artifacts/mlp_history.csv
+backend/artifacts/model_comparison.csv
+*.log

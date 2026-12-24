@@ -1,0 +1,36 @@
+{
+  "sha256": "f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b",
+  "raw_rows": 100000,
+  "clean_rows": 96146,
+  "label_counts": {
+    "0": 91500,
+    "1": 8500
+  },
+  "missing_cells": 0,
+  "numeric_ranges": {
+    "age": [
+      0.08,
+      80.0
+    ],
+    "hypertension": [
+      0.0,
+      1.0
+    ],
+    "heart_disease": [
+      0.0,
+      1.0
+    ],
+    "bmi": [
+      10.01,
+      95.69
+    ],
+    "HbA1c_level": [
+      3.5,
+      9.0
+    ],
+    "blood_glucose_level": [
+      80.0,
+      300.0
+    ]
+  }
+}
