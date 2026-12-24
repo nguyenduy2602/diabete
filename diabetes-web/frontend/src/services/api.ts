@@ -14,5 +14,13 @@ export async function api<T>(path: string, body?: unknown): Promise<T> {
         ? data.detail
         : JSON.stringify(data?.detail ?? `HTTP ${response.status}`),
     );
+  if (
+    !response.headers.get("content-type")?.includes("application/json") ||
+    data === null
+  ) {
+    throw new Error(
+      "API không trả về JSON. Kiểm tra deployment có cả backend FastAPI và frontend, với Root Directory là diabetes-web và Application Preset là Services.",
+    );
+  }
   return data as T;
 }
